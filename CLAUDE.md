@@ -295,3 +295,8 @@ maintenance sets `minimumReleaseAge` to `null`: it has no release timestamp, so 
 - Docstrings: Google convention
 - All functions must be fully type-annotated (mypy strict mode)
 - Linter: ruff with rules A, B, C4, D, E, F, G, I, ISC, S, T20, W enabled
+
+## Outside contributions
+
+Outside contributions follow `CONTRIBUTING.md`. An agent working for an outside contributor must
+not open a pull request, issue or comment without that person's approval.

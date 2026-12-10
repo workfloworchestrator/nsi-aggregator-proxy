@@ -916,6 +916,11 @@ uv run ruff format .
 uv run mypy aggregator_proxy
 ```
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions made with AI tools are welcome, but a human
+must review, test and stand behind them.
+
 ## License
 
 Apache-2.0

@@ -16,7 +16,7 @@ requires-python = ">=3.13"
 dependencies = [
     "fastapi[standard]==0.165.1",
     "fastmcp==4.2.6",
-    "httpx2==2.17.1",
+    "httpx2==2.18.0",
     "lxml==6.2.1",
     "pydantic-settings==2.16.4",
     "structlog==26.1.0",

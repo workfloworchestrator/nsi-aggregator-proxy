@@ -16,11 +16,11 @@ requires-python = ">=3.13"
 dependencies = [
     "fastapi[standard]==0.165.2",
     "fastmcp==4.2.7",
-    "httpx2==2.18.0",
+    "httpx2==2.18.1",
     "lxml==6.2.1",
     "pydantic-settings==2.16.4",
     "structlog==26.1.0",
-    "uvicorn[standard]==0.55.0",
+    "uvicorn[standard]==0.56.0",
 ]
 
 [project.urls]

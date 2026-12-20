@@ -14,8 +14,8 @@ maintainers = [
 ]
 requires-python = ">=3.13"
 dependencies = [
-    "fastapi[standard]==0.167.0",
-    "fastmcp==4.2.8",
+    "fastapi[standard]==0.168.0",
+    "fastmcp==4.2.9",
     "httpx2==2.18.1",
     "lxml==6.2.1",
     "pydantic-settings==2.16.4",
